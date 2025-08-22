@@ -1,0 +1,27 @@
+{
+  "name": "approval_app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "private": true,
+  "workspaces":[
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "server:dev": "npm --workspace apps/server run dev",
+    "server:build": "npm --workspace apps/server run build",
+    "server:start": "npm --workspace apps/server run start",
+    "client:dev": "npm --workspace apps/web run dev",
+    "client:build": "npm --workspace apps/web run build",
+    "client:start": "npm --workspace apps/web run start",
+    "client:lint": "npm --workspace apps/web run lint",
+    "concurrently": "concurrently \"npm run server:dev\" \"npm run client:dev\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}

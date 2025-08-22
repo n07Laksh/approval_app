@@ -1,0 +1,35 @@
+# root level ignoring
+# dependencies
+node_modules/
+
+# build
+dist/
+build/
+
+# env
+.env
+.env.local
+
+# logs
+logs
+*.log
+
+# system
+.DS_Store
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+
+
+
+# nested folders
+apps/**/node_modules/
+apps/**/.env
+apps/**/dist/
+apps/**/build/
+apps/**/logs/
+apps/**/.next
+packages/**/dist/
+

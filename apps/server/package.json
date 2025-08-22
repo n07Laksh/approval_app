@@ -1,0 +1,34 @@
+{
+  "name": "approval_server",
+  "version": "1.0.0",
+  "description": "Backend for Auth, CRUD, User, Task management etc.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon build/index.js",
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts"
+  },
+  "author": "Laksh",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.0.14",
+    "@types/pg": "^8.15.4",
+    "nodemon": "^3.1.10",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}
